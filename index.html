@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>💙</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #000;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .box {
+      border: 2px dashed white;
+      padding: 30px 40px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .content {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  animation: fade 0.6s ease-in;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+    }
+
+    img {
+      max-width: 300px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-weight: 300;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="clickBox" onclick="showContent()">
+    <h2>Buraya tıkla</h2>
+  </div>
+
+  <div class="content" id="content">
+    <img src="a.gif">
+    <h1>Benden sana hediye 💙</h1>
+  </div>
+
+  <script>
+    function showContent() {
+      document.getElementById("clickBox").style.display = "none";
+      document.getElementById("content").style.display = "flex";
+    }
+  </script>
+
+</body>
+</html>
